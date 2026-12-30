@@ -48,7 +48,7 @@ If you are building an AI literacy course, a workplace AI policy training, or a 
 |`addendum-b-emotional-safety-protocols.md`|Appendix B — Emotional Safety Protocols for AI Replica Systems; grief replicas; attachment monitoring; posthumous consent framework                                                                                                                                                                          |
 |`addendum-c-five-safety-rules.md`         |Appendix C — Five Safety Rules Quick Reference; HELMET/SEATBELT/AUDIT multi-layer protocol                                                                                                                                                                                                                   |
 |`addendum-d-firewall-test-protocol.md`    |Appendix D — Personal Knowledge Firewall Test Protocol; six-question fabrication defense battery escalating from neutral to emotionally pressured                                                                                                                                                            |
-|`sovereign-thinking-tools/`               |48-tool cognitive framework — see [`sovereign-thinking-tools/README.md`](sovereign-thinking-tools/README.md) for the full index                                                                                                                                                                              |
+|`sovereign-thinking-tools/`               |[Selected thinking tools](sovereign-thinking-tools/%20sovereign-thinking-tools-README.md)                                                                                                                                                                              |
 |`working-notes/`                          |Ecosystem synthesis notes and experiment design documents. `byzantine-experiment-design.md` — Byzantine prompt contamination experiment design (SFR treatment condition, position variable); citation routing for Ugare & Chandra (SFR/TCP), Lanham (routing infrastructure), spikes-sinks mechanistic paper.|
 |`LICENSE.md`                              |License                                                                                                                                                                                                                                                                                                      |
 
@@ -480,17 +480,17 @@ Each tool is governed by the Frozen Kernel, includes built-in sovereignty safegu
 
 |Tool                                                                  |Name                             |The Problem It Solves                                                                   |
 |----------------------------------------------------------------------|---------------------------------|----------------------------------------------------------------------------------------|
-|[1](sovereign-thinking-tools/tool-01-analogical-translation-engine.md)|**Analogical Translation Engine**|Stuck — translates the problem to a new domain to reveal the solution                   |
-|[2](sovereign-thinking-tools/tool-02-constraint-forge.md)             |**Constraint Forge**             |Too many options — applies deterministic pressure until only the essential remains      |
-|[3](sovereign-thinking-tools/tool-03-compression-filter.md)           |**Compression Filter**           |Too much noise — strips any output to its three-word irreducible essence                |
-|[4](sovereign-thinking-tools/tool-04-constraint-inversion-engine.md)  |**Constraint Inversion Engine**  |Blocked by assumptions — tests whether constraints are structural, cultural, or imagined|
-|[5](sovereign-thinking-tools/tool-05-reverse-telescope.md)            |**Reverse Telescope**            |Can’t see the shape — changes scale until a familiar pattern becomes visible            |
+|[1](sovereign-thinking-tools/%20analogical-translation-engine.md)|**Analogical Translation Engine**|Stuck — translates the problem to a new domain to reveal the solution                   |
+|[2](sovereign-thinking-tools/%20constraint-forge.md)             |**Constraint Forge**             |Too many options — applies deterministic pressure until only the essential remains      |
+|[3](sovereign-thinking-tools/%20compression-filter.md)           |**Compression Filter**           |Too much noise — strips any output to its three-word irreducible essence                |
+|[4](sovereign-thinking-tools/%20constraint-conversion-engine.md)  |**Constraint Inversion Engine**  |Blocked by assumptions — tests whether constraints are structural, cultural, or imagined|
+|[5](sovereign-thinking-tools/%20reverse-telescope.md)            |**Reverse Telescope**            |Can’t see the shape — changes scale until a familiar pattern becomes visible            |
 
 Tool 6 (Negative Space Mapper) has its own implementation repository: [negative-space-mapper](https://github.com/richard-porter/negative-space-mapper).
 
-Tools 47–48 (Cascade Failure Detector, Conrad) are documented in the full index. Conrad (Tool 48) is a pre-decision consequence simulator for building judgment before experience provides it — the developmental counterpart to the Cascade Failure Detector’s structural diagnostics.
+Tools 47–48 (Cascade Failure Detector, Conrad) are documented in the public index. Conrad (Tool 48) is a pre-decision consequence simulator for building judgment before experience provides it — the developmental counterpart to the Cascade Failure Detector’s structural diagnostics.
 
-The full 48-tool index is maintained in [`sovereign-thinking-tools/README.md`](sovereign-thinking-tools/README.md).
+The [public index](sovereign-thinking-tools/%20sovereign-thinking-tools-README.md) lists tools 1–5, 47 and 48 and links to the separate Negative Space Mapper.
 
 -----
 

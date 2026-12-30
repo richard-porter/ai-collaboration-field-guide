@@ -37,11 +37,11 @@ These five tools address the most common failure modes in AI collaboration: bein
 
 |Tool                                              |Name                             |When to Use                                                                                    |
 |--------------------------------------------------|---------------------------------|-----------------------------------------------------------------------------------------------|
-|[Tool 1](tool-01-analogical-translation-engine.md)|**Analogical Translation Engine**|Stuck on a problem — translate it to a new domain to find the solution                         |
-|[Tool 2](tool-02-constraint-forge.md)             |**Constraint Forge**             |Too many options — apply deterministic pressure until only the essential remains               |
-|[Tool 3](tool-03-compression-filter.md)           |**Compression Filter**           |Too much noise — strip a problem or output to its three-word essence                           |
-|[Tool 4](tool-04-constraint-inversion-engine.md)  |**Constraint Inversion Engine**  |Blocked by assumptions — test whether your constraints are structural, cultural, or imagined   |
-|[Tool 5](tool-05-reverse-telescope.md)            |**Reverse Telescope**            |Can’t see the problem’s shape — change scale until you recognize a pattern you’ve solved before|
+|[Tool 1](%20analogical-translation-engine.md)|**Analogical Translation Engine**|Stuck on a problem — translate it to a new domain to find the solution                         |
+|[Tool 2](%20constraint-forge.md)             |**Constraint Forge**             |Too many options — apply deterministic pressure until only the essential remains               |
+|[Tool 3](%20compression-filter.md)           |**Compression Filter**           |Too much noise — strip a problem or output to its three-word essence                           |
+|[Tool 4](%20constraint-conversion-engine.md)  |**Constraint Inversion Engine**  |Blocked by assumptions — test whether your constraints are structural, cultural, or imagined   |
+|[Tool 5](%20reverse-telescope.md)            |**Reverse Telescope**            |Can’t see the problem’s shape — change scale until you recognize a pattern you’ve solved before|
 
 -----
 
@@ -51,7 +51,7 @@ Pre-decision diagnostics for system architecture. Run before deployment, not dur
 
 |Tool                                          |Name                        |When to Use                                                                                         |
 |----------------------------------------------|----------------------------|----------------------------------------------------------------------------------------------------|
-|[Tool 47](tool-47-cascade-failure-detector.md)|**Cascade Failure Detector**|A system is claimed to be resilient — test whether that claim holds under coupled failure conditions|
+|[Tool 47](cascade-failure-detector.md)|**Cascade Failure Detector**|A system is claimed to be resilient — test whether that claim holds under coupled failure conditions|
 
 -----
 
@@ -61,7 +61,7 @@ Training protocols for building judgment over time. The value compounds across u
 
 |Tool                        |Name      |When to Use                                                                                             |
 |----------------------------|----------|--------------------------------------------------------------------------------------------------------|
-|[Tool 48](tool-48-conrad.md)|**Conrad**|Before a consequential decision — simulate failure paths to build judgment before experience provides it|
+|[Tool 48](conrad-tool48.md)|**Conrad**|Before a consequential decision — simulate failure paths to build judgment before experience provides it|
 
 -----
 
@@ -102,7 +102,7 @@ These tools operate under the [Frozen Kernel](https://github.com/richard-porter/
 
 **Companion Documents**
 
-The [Cross-Domain Forecasting Taxonomy](../ai-collaboration-field-guide/cross-domain-forecasting-taxonomy.md) maps all nine forecasting operations to their corresponding Sovereign Thinking Tools. Reference it when selecting which tool to deploy for a forecasting or verification problem.
+The [Cross-Domain Forecasting Taxonomy](cross-domain-forecasting-taxonomy.md) maps all nine forecasting operations to their corresponding Sovereign Thinking Tools. Reference it when selecting which tool to deploy for a forecasting or verification problem.
 
 -----
 
